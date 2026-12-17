@@ -1,0 +1,2184 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dipsu and Dilkumari Kirana Pasal</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #0f7a4d;
+  --green-dark: #0a5a3a;
+  --green-soft: #e6f4ec;
+  --ink: #1b2430;
+  --muted: #6b7686;
+  --line: #e3e8ef;
+  --bg: #f1f6f3;
+  --card: #ffffff;
+  --red: #d33a3a;
+  --red-soft: #fdeaea;
+  --amber: #b86e00;
+  --amber-soft: #fff4dc;
+  --radius: 14px;
+  --shadow: 0 4px 18px rgba(16, 40, 30, 0.07);
+  --shadow-hover: 0 10px 28px rgba(16, 40, 30, 0.13);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Noto Sans Devanagari", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+/* ============ HEADER ============ */
+header {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--green-dark), var(--green) 70%, #19a066);
+  color: white;
+  padding: 28px 24px 34px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+header::after {
+  content: "";
+  position: absolute;
+  right: -60px;
+  top: -80px;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  right: 120px;
+  bottom: -110px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+header > * {
+  position: relative;
+  z-index: 1;
+}
+
+header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  letter-spacing: 0.2px;
+}
+
+header p {
+  opacity: 0.92;
+  font-size: 14px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.bs-pill {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.sound-btn {
+  padding: 10px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  color: white;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.sound-btn:hover {
+  background: rgba(255, 255, 255, 0.28);
+  transform: translateY(-1px);
+}
+
+.sound-btn.off {
+  background: rgba(211, 58, 58, 0.85);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+/* ============ MENU ============ */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  gap: 8px;
+  padding: 12px 18px;
+  margin-top: -18px;
+  background: white;
+  border-radius: 16px 16px 0 0;
+  box-shadow: 0 6px 18px rgba(16, 40, 30, 0.08);
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+nav button {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+nav button:hover {
+  background: var(--green-soft);
+  color: var(--green-dark);
+}
+
+nav button.active {
+  background: var(--green);
+  color: white;
+  box-shadow: 0 4px 12px rgba(15, 122, 77, 0.35);
+}
+
+/* ============ LAYOUT ============ */
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px 20px 10px;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+  animation: fadeUp 0.35s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h2 {
+  font-size: 23px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+h2::before {
+  content: "";
+  width: 6px;
+  height: 26px;
+  border-radius: 4px;
+  background: linear-gradient(var(--green), #19a066);
+}
+
+h3 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+/* ============ CARDS ============ */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.card {
+  --accent: var(--green);
+  --accent-soft: var(--green-soft);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: var(--card);
+  padding: 18px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border-left: 5px solid var(--accent);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.card:nth-child(2) { --accent: #1f8a5b; --accent-soft: #e3f5ec; }
+.card:nth-child(3) { --accent: #7a4fd6; --accent-soft: #efe8fb; }
+.card:nth-child(4) { --accent: #e0801a; --accent-soft: #fdf0de; }
+.card:nth-child(5) { --accent: #1a7fd1; --accent-soft: #e3f0fb; }
+.card:nth-child(6) { --accent: #c2477a; --accent-soft: #fbe7f0; }
+
+.card .icon {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--accent-soft);
+  display: grid;
+  place-items: center;
+  font-size: 26px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.card h3 {
+  font-size: 22px;
+  color: var(--accent);
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+
+.panel {
+  background: var(--card);
+  padding: 22px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+/* ============ FORMS & BUTTONS ============ */
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #2c3645;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 15px;
+  background: #fbfcfd;
+  color: var(--ink);
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+input:hover, select:hover {
+  border-color: #c3ccd8;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--green);
+  background: white;
+  box-shadow: 0 0 0 4px rgba(15, 122, 77, 0.14);
+}
+
+.search-box {
+  margin: 14px 0;
+  max-width: 460px;
+}
+
+.primary {
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 10px;
+  color: white;
+  background: linear-gradient(135deg, var(--green), #19a066);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  align-self: end;
+  box-shadow: 0 6px 16px rgba(15, 122, 77, 0.3);
+  transition: transform 0.15s, box-shadow 0.2s;
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(15, 122, 77, 0.38);
+}
+
+.primary:active {
+  transform: translateY(0);
+}
+
+.danger-btn {
+  padding: 10px 15px;
+  border: 1px solid #f2b8b8;
+  border-radius: 10px;
+  background: var(--red-soft);
+  color: var(--red);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.danger-btn:hover {
+  background: #fad4d4;
+  transform: translateY(-1px);
+}
+
+.reset-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+/* ============ NEPALI DATE PICKER ============ */
+.np-date-wrap {
+  position: relative;
+}
+
+.np-date-input {
+  cursor: pointer;
+}
+
+.np-calendar-popup {
+  display: none;
+  position: fixed;
+  z-index: 200;
+  width: 316px;
+  max-width: calc(100vw - 20px);
+  background: #ffffff;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 16px 38px rgba(16, 40, 30, 0.22);
+  padding: 12px;
+}
+
+.np-calendar-popup.open {
+  display: block;
+  animation: fadeUp 0.16s ease;
+}
+
+.np-cal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.np-cal-title {
+  font-weight: 700;
+  font-size: 14.5px;
+  color: var(--green-dark);
+  text-align: center;
+  flex: 1;
+}
+
+.np-cal-nav {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #f8fbf9;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.np-cal-nav:hover {
+  background: var(--green-soft);
+  color: var(--green-dark);
+}
+
+.np-cal-weekdays,
+.np-cal-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  text-align: center;
+}
+
+.np-cal-weekdays span {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--muted);
+  padding: 4px 0;
+}
+
+.np-day-btn {
+  height: 36px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.np-day-btn:hover {
+  background: var(--green-soft);
+  color: var(--green-dark);
+}
+
+.np-day-btn.today {
+  border: 1.5px solid var(--green);
+}
+
+.np-day-btn.selected {
+  background: var(--green);
+  color: #ffffff;
+}
+
+.np-cal-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #edf0f4;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.np-today-btn {
+  border: 0;
+  background: var(--green-soft);
+  color: var(--green-dark);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+/* ============ SUGGESTION LIST ============ */
+.picker {
+  position: relative;
+}
+
+.suggest {
+  display: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  z-index: 50;
+  margin-top: 6px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  max-height: 270px;
+  overflow-y: auto;
+  box-shadow: 0 14px 34px rgba(16, 40, 30, 0.18);
+}
+
+.suggest.open {
+  display: block;
+  animation: fadeUp 0.18s ease;
+}
+
+.suggest div {
+  padding: 11px 14px;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f3f6;
+  transition: background 0.15s;
+}
+
+.suggest div:last-child {
+  border-bottom: 0;
+}
+
+.suggest div:hover {
+  background: var(--green-soft);
+}
+
+.suggest small {
+  color: var(--muted);
+}
+
+.suggest .none {
+  color: var(--muted);
+  cursor: default;
+}
+
+.suggest .none:hover {
+  background: white;
+}
+
+/* ============ TABLES ============ */
+.table-wrap {
+  overflow-x: auto;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 650px;
+}
+
+th, td {
+  padding: 13px 14px;
+  text-align: left;
+  border-bottom: 1px solid #edf0f4;
+}
+
+th {
+  background: var(--green-soft);
+  color: var(--green-dark);
+  font-size: 13.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+  background: #fafcfb;
+}
+
+tbody tr {
+  transition: background 0.15s;
+}
+
+tbody tr:hover {
+  background: #eef8f2;
+}
+
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.badge {
+  display: inline-block;
+  min-width: 42px;
+  text-align: center;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.badge.ok {
+  background: var(--green-soft);
+  color: var(--green-dark);
+}
+
+.badge.bad {
+  background: var(--red-soft);
+  color: var(--red);
+}
+
+/* ============ NOTICE / LOW STOCK ============ */
+.notice {
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  background: var(--amber-soft);
+  color: var(--amber);
+  font-weight: 600;
+  border-left: 5px solid #f0a623;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(240, 166, 35, 0.35); }
+  50% { box-shadow: 0 0 0 8px rgba(240, 166, 35, 0); }
+}
+
+.low-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.low-item {
+  padding: 13px 15px;
+  border-radius: 12px;
+  background: var(--red-soft);
+  border-left: 5px solid var(--red);
+}
+
+.low-item strong {
+  display: block;
+  color: var(--red);
+  font-size: 16px;
+}
+
+.low-item span {
+  color: #7a3b3b;
+  font-size: 13px;
+}
+
+.low {
+  color: var(--red);
+  font-weight: 700;
+}
+
+.good {
+  color: var(--green);
+  font-weight: 600;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.small {
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* ============ REPORT ============ */
+.report-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.report-box {
+  padding: 18px;
+  border-radius: 12px;
+  background: var(--green-soft);
+}
+
+.report-box h3 {
+  margin-bottom: 12px;
+  color: var(--green-dark);
+}
+
+.report-box p {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px dashed #b9d9c7;
+}
+
+.report-box p:last-of-type {
+  border-bottom: 0;
+}
+
+.report-actions {
+  margin-top: 14px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 24px 12px 30px;
+}
+
+/* ============ MOBILE ============ */
+@media (max-width: 600px) {
+  header {
+    padding: 22px 16px 30px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  main {
+    padding: 18px 12px 6px;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+
+  nav {
+    padding: 10px 12px;
+  }
+
+  nav button {
+    padding: 9px 14px;
+    font-size: 14px;
+  }
+
+  .card h3 {
+    font-size: 19px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <h1>🏪 Dipsu and Dilkumari Kirana Pasal</h1>
+    <p>मौज्दात • खरिद • बिक्री • नाफा • नेपाली पात्रो (वि.सं.)</p>
+  </div>
+  <div class="header-right">
+    <span id="headerBsDate" class="bs-pill">📅 वि.सं. २०८३ पुस २</span>
+    <button id="soundBtn" class="sound-btn" type="button">🔔 आवाज: खुला</button>
+  </div>
+</header>
+
+<nav>
+  <button data-page="dashboard" class="active" onclick="showPage('dashboard')">🏠 मुख्य विवरण</button>
+  <button data-page="products" onclick="showPage('products')">📦 सामान व्यवस्थापन</button>
+  <button data-page="purchase" onclick="showPage('purchase')">🛒 सामान खरिद</button>
+  <button data-page="sales" onclick="showPage('sales')">💰 सामान बिक्री</button>
+  <button data-page="reports" onclick="showPage('reports')">📊 हिसाब विवरण</button>
+</nav>
+
+<main>
+
+<section id="dashboard" class="page active">
+  <h2>मुख्य विवरण</h2>
+
+  <div id="lowNotice"></div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">💵</div>
+      <div>
+        <p>आजको बिक्री</p>
+        <h3 id="todaySales">रु. ०</h3>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">📈</div>
+      <div>
+        <p>आजको कुल नाफा</p>
+        <h3 id="todayProfit">रु. ०</h3>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏆</div>
+      <div>
+        <p>यो महिनाको कुल नाफा</p>
+        <h3 id="monthProfit">रु. ०</h3>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">📦</div>
+      <div>
+        <p>मौज्दातमा रहेको सामान</p>
+        <h3 id="stockCount">०</h3>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧾</div>
+      <div>
+        <p>यो महिनाको बिक्री</p>
+        <h3 id="monthSales">रु. ०</h3>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏷️</div>
+      <div>
+        <p>मौज्दात सामानको अनुमानित खरिद मूल्य</p>
+        <h3 id="stockValue">रु. ०</h3>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>⚠️ कम मौज्दात भएका सामान</h3>
+    <div id="lowStockList"></div>
+
+    <div class="reset-bar">
+      <span class="small muted" style="margin-top:0;">
+        सुरुदेखि नयाँ हिसाब सुरु गर्न टेस्ट डेटा हटाउन सक्नुहुन्छ।
+      </span>
+      <button type="button" class="danger-btn" onclick="resetAllTestData()">
+        🗑️ सबै टेस्ट डेटा हटाउनुहोस्
+      </button>
+    </div>
+  </div>
+</section>
+
+<section id="products" class="page">
+  <h2>सामान व्यवस्थापन</h2>
+
+  <div class="panel">
+    <h3>नयाँ सामान थप्नुहोस्</h3>
+
+    <p class="small muted">
+      नयाँ सामान थप्नुहोस्। सामानको मात्रा बढाउन खरिद पृष्ठ प्रयोग गर्नुहोस्।
+    </p>
+
+    <br>
+
+    <form id="productForm">
+      <div>
+        <label for="pName">सामानको नाम</label>
+        <input id="pName" required placeholder="जस्तै: चामल, तेल, साबुन">
+      </div>
+
+      <div>
+        <label for="pCategory">सामानको प्रकार</label>
+        <input id="pCategory" placeholder="जस्तै: खाद्यान्न">
+      </div>
+
+      <div>
+        <label for="pUnit">एकाइ</label>
+        <input id="pUnit" list="unitOptions" placeholder="जस्तै: केजी" required>
+
+        <datalist id="unitOptions">
+          <option value="केजी">
+          <option value="ग्राम">
+          <option value="लिटर">
+          <option value="प्याकेट">
+          <option value="थान">
+          <option value="बोतल">
+          <option value="कार्टुन">
+          <option value="बोरा">
+          <option value="दर्जन">
+        </datalist>
+      </div>
+
+      <div>
+        <label for="pMin">कम मौज्दातको सीमा</label>
+        <input id="pMin" type="number" min="0" step="any" value="5" required>
+      </div>
+
+      <button class="primary" type="submit">सामान सुरक्षित गर्नुहोस्</button>
+    </form>
+  </div>
+
+  <div class="panel">
+    <h3>सबै सामान र मौज्दात</h3>
+
+    <div class="search-box">
+      <label for="productSearch">🔍 सामान खोज्नुहोस्</label>
+      <input id="productSearch" type="search" placeholder="नाम वा प्रकार लेख्नुहोस्...">
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>सामान</th>
+            <th>प्रकार</th>
+            <th>मौज्दात</th>
+            <th>एकाइ</th>
+            <th>खरिद मूल्य</th>
+            <th>बिक्री मूल्य</th>
+            <th>न्यूनतम सीमा</th>
+            <th>कार्य</th>
+          </tr>
+        </thead>
+        <tbody id="productTable"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="purchase" class="page">
+  <h2>सामान खरिद विवरण</h2>
+
+  <div class="panel">
+    <p class="muted">
+      सामान किनेपछि मात्रा, खरिद मूल्य र बिक्री मूल्य भर्नुहोस्।
+    </p>
+
+    <br>
+
+    <form id="purchaseForm">
+      <div>
+        <label for="buyProductSearch">सामान छान्नुहोस्</label>
+        <div class="picker" id="buyPicker">
+          <input id="buyProductSearch" placeholder="सामानको नाम लेख्नुहोस्..." autocomplete="off" required>
+          <div id="buyProductList" class="suggest"></div>
+          <input type="hidden" id="buyProduct">
+        </div>
+      </div>
+
+      <div>
+        <label for="buyQty">आएको मात्रा</label>
+        <input id="buyQty" type="number" min="0.001" step="any" required>
+      </div>
+
+      <div>
+        <label for="buyCost">प्रति एकाइ खरिद मूल्य (रु.)</label>
+        <input id="buyCost" type="number" min="0" step="any" required>
+      </div>
+
+      <div>
+        <label for="buyPrice">प्रति एकाइ बिक्री मूल्य (रु.)</label>
+        <input id="buyPrice" type="number" min="0" step="any" required>
+      </div>
+
+      <div class="np-date-wrap">
+        <label for="buyDate">खरिद मिति (वि.सं.)</label>
+        <input id="buyDate" class="np-date-input" type="text" placeholder="YYYY-MM-DD (वि.सं.)" autocomplete="off" required>
+      </div>
+
+      <button class="primary" type="submit">खरिद सुरक्षित गर्नुहोस्</button>
+    </form>
+  </div>
+
+  <div class="panel">
+    <h3>खरिद इतिहास</h3>
+
+    <div class="search-box">
+      <label for="purchaseSearch">🔍 खरिद खोज्नुहोस्</label>
+      <input id="purchaseSearch" type="search" placeholder="सामानको नाम वा मिति (जस्तै 2083-09 वा 2026-12)...">
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>मिति (वि.सं.)</th>
+            <th>सामान</th>
+            <th>मात्रा</th>
+            <th>प्रति एकाइ मूल्य</th>
+            <th>जम्मा खर्च</th>
+          </tr>
+        </thead>
+        <tbody id="purchaseTable"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="sales" class="page">
+  <h2>सामान बिक्री विवरण</h2>
+
+  <div class="panel">
+    <form id="salesForm">
+      <div>
+        <label for="saleProductSearch">सामान छान्नुहोस्</label>
+        <div class="picker" id="salePicker">
+          <input id="saleProductSearch" placeholder="सामानको नाम लेख्नुहोस्..." autocomplete="off" required>
+          <div id="saleProductList" class="suggest"></div>
+          <input type="hidden" id="saleProduct">
+        </div>
+      </div>
+
+      <div>
+        <label for="saleQty">बेचेको मात्रा</label>
+        <input id="saleQty" type="number" min="0.001" step="any" required>
+      </div>
+
+      <div>
+        <label for="salePrice">प्रति एकाइ बिक्री मूल्य (रु.)</label>
+        <input id="salePrice" type="number" min="0" step="any" required>
+      </div>
+
+      <div class="np-date-wrap">
+        <label for="saleDate">बिक्री मिति (वि.सं.)</label>
+        <input id="saleDate" class="np-date-input" type="text" placeholder="YYYY-MM-DD (वि.सं.)" autocomplete="off" required>
+      </div>
+
+      <button class="primary" type="submit">बिक्री सुरक्षित गर्नुहोस्</button>
+    </form>
+
+    <p id="saleHint" class="small muted"></p>
+  </div>
+
+  <div class="panel">
+    <h3>बिक्री इतिहास</h3>
+
+    <div class="search-box">
+      <label for="salesSearch">🔍 बिक्री खोज्नुहोस्</label>
+      <input id="salesSearch" type="search" placeholder="सामानको नाम वा मिति (जस्तै 2083-09 वा 2026-12)...">
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>मिति (वि.सं.)</th>
+            <th>सामान</th>
+            <th>मात्रा</th>
+            <th>प्रति एकाइ बिक्री</th>
+            <th>जम्मा बिक्री</th>
+            <th>कुल नाफा</th>
+          </tr>
+        </thead>
+        <tbody id="salesTable"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="reports" class="page">
+  <h2>दैनिक तथा मासिक हिसाब</h2>
+
+  <div class="panel">
+    <div class="report-top">
+      <div class="np-date-wrap" style="max-width: 300px; flex: 1 1 220px;">
+        <label for="reportDate">हिसाब हेर्ने मिति छान्नुहोस् (वि.सं.)</label>
+        <input type="text" id="reportDate" class="np-date-input" placeholder="YYYY-MM-DD (वि.सं.)" autocomplete="off">
+      </div>
+
+      <button type="button" class="danger-btn" onclick="resetAllTestData()">
+        🗑️ सबै टेस्ट डेटा हटाउनुहोस्
+      </button>
+    </div>
+
+    <div id="reportResult"></div>
+  </div>
+</section>
+
+</main>
+
+<div id="npCalendarPopup" class="np-calendar-popup" aria-hidden="true">
+  <div class="np-cal-header">
+    <button type="button" class="np-cal-nav" id="npPrevMonth" title="अघिल्लो महिना">‹</button>
+    <div id="npCalTitle" class="np-cal-title"></div>
+    <button type="button" class="np-cal-nav" id="npNextMonth" title="अर्को महिना">›</button>
+  </div>
+  <div class="np-cal-weekdays">
+    <span>आइत</span>
+    <span>सोम</span>
+    <span>मंगल</span>
+    <span>बुध</span>
+    <span>बिही</span>
+    <span>शुक्र</span>
+    <span>शनि</span>
+  </div>
+  <div id="npCalDays" class="np-cal-days"></div>
+  <div class="np-cal-footer">
+    <span id="npCalSub">नेपाली पात्रो (वि.सं.)</span>
+    <button type="button" class="np-today-btn" id="npTodayBtn">आज</button>
+  </div>
+</div>
+
+<footer>
+  🏪 Dipsu and Dilkumari Kirana Pasal • हिसाबकिताब सजिलो बनाउनुहोस्
+</footer>
+
+<script>
+const KEY = "kirana_management_ne_v2";
+const SOUND_KEY = "kirana_sound_on";
+let db;
+
+try {
+  db = JSON.parse(localStorage.getItem(KEY)) || {
+    products: [],
+    purchases: [],
+    sales: []
+  };
+} catch (error) {
+  db = { products: [], purchases: [], sales: [] };
+}
+
+db.products = (db.products || []).map(p => ({ category: "", ...p }));
+db.purchases = db.purchases || [];
+db.sales = db.sales || [];
+
+/* ================= NEPALI CALENDAR (BS <-> AD) ================= */
+const BS_MONTHS_NE = [
+  "बैशाख", "जेठ", "असार", "साउन", "भदौ", "असोज",
+  "कार्तिक", "मंसिर", "पुस", "माघ", "फागुन", "चैत"
+];
+
+const BS_MONTH_DAYS = {
+  2080: [31, 32, 31, 32, 31, 30, 30, 29, 30, 29, 30, 30],
+  2081: [31, 32, 31, 32, 31, 30, 30, 30, 29, 29, 30, 30],
+  2082: [31, 31, 32, 32, 31, 30, 30, 29, 30, 29, 30, 30],
+  2083: [31, 31, 32, 32, 31, 30, 30, 30, 29, 30, 29, 30],
+  2084: [31, 32, 31, 32, 31, 30, 30, 30, 29, 30, 29, 30],
+  2085: [31, 31, 32, 31, 32, 30, 30, 30, 29, 30, 29, 30],
+  2086: [31, 32, 31, 32, 31, 30, 30, 29, 30, 29, 30, 30],
+  2087: [31, 31, 32, 32, 31, 30, 30, 29, 30, 29, 30, 30]
+};
+
+// Reference point: 2083-09-02 BS = 2026-12-17 AD
+const REF_BS = { year: 2083, month: 9, day: 2 };
+const REF_AD_UTC_MS = Date.UTC(2026, 11, 17);
+const MS_PER_DAY = 86400000;
+
+function pad2(n) {
+  return String(n).padStart(2, "0");
+}
+
+function getBsMonthDays(year, month) {
+  if (BS_MONTH_DAYS[year] && BS_MONTH_DAYS[year][month - 1]) {
+    return BS_MONTH_DAYS[year][month - 1];
+  }
+  return 30;
+}
+
+function parseAdToUtcMs(adStr) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(adStr || "").trim());
+  if (!m) return null;
+  const y = Number(m[1]);
+  const mo = Number(m[2]);
+  const d = Number(m[3]);
+  const dt = new Date(Date.UTC(y, mo - 1, d));
+  if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) {
+    return null;
+  }
+  return dt.getTime();
+}
+
+function formatUtcMsToAd(ms) {
+  const dt = new Date(ms);
+  return `${dt.getUTCFullYear()}-${pad2(dt.getUTCMonth() + 1)}-${pad2(dt.getUTCDate())}`;
+}
+
+function bsToAd(bsStr) {
+  const m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(String(bsStr || "").trim());
+  if (!m) return null;
+  const targetYear = Number(m[1]);
+  const targetMonth = Number(m[2]);
+  const targetDay = Number(m[3]);
+
+  if (targetMonth < 1 || targetMonth > 12 || targetDay < 1 || targetDay > 32) return null;
+
+  let curY = REF_BS.year;
+  let curM = REF_BS.month;
+  let curD = REF_BS.day;
+  let diffDays = 0;
+
+  while (curY < targetYear || (curY === targetYear && curM < targetMonth) || (curY === targetYear && curM === targetMonth && curD < targetDay)) {
+    const dim = getBsMonthDays(curY, curM);
+    curD++;
+    diffDays++;
+    if (curD > dim) {
+      curD = 1;
+      curM++;
+      if (curM > 12) {
+        curM = 1;
+        curY++;
+      }
+    }
+    if (Math.abs(diffDays) > 40000) return null;
+  }
+
+  while (curY > targetYear || (curY === targetYear && curM > targetMonth) || (curY === targetYear && curM === targetMonth && curD > targetDay)) {
+    curD--;
+    diffDays--;
+    if (curD < 1) {
+      curM--;
+      if (curM < 1) {
+        curM = 12;
+        curY--;
+      }
+      curD = getBsMonthDays(curY, curM);
+    }
+    if (Math.abs(diffDays) > 40000) return null;
+  }
+
+  return formatUtcMsToAd(REF_AD_UTC_MS + diffDays * MS_PER_DAY);
+}
+
+function adToBs(adStr) {
+  const ms = parseAdToUtcMs(adStr);
+  if (ms === null) return "";
+  let diffDays = Math.round((ms - REF_AD_UTC_MS) / MS_PER_DAY);
+
+  let curY = REF_BS.year;
+  let curM = REF_BS.month;
+  let curD = REF_BS.day;
+
+  while (diffDays > 0) {
+    const dim = getBsMonthDays(curY, curM);
+    const remInMonth = dim - curD + 1;
+    if (diffDays >= remInMonth) {
+      diffDays -= remInMonth;
+      curD = 1;
+      curM++;
+      if (curM > 12) {
+        curM = 1;
+        curY++;
+      }
+    } else {
+      curD += diffDays;
+      diffDays = 0;
+    }
+  }
+
+  while (diffDays < 0) {
+    const stepBack = Math.min(-diffDays, curD);
+    if (curD > stepBack) {
+      curD -= stepBack;
+      diffDays += stepBack;
+    } else {
+      diffDays += curD;
+      curM--;
+      if (curM < 1) {
+        curM = 12;
+        curY--;
+      }
+      curD = getBsMonthDays(curY, curM);
+      if (diffDays < 0) {
+        const take = Math.min(-diffDays, curD - 1);
+        curD -= take;
+        diffDays += take;
+      }
+    }
+  }
+
+  return `${curY}-${pad2(curM)}-${pad2(curD)}`;
+}
+
+function toNepaliDigits(str) {
+  const map = { "0": "०", "1": "१", "2": "२", "3": "३", "4": "४", "5": "५", "6": "६", "7": "७", "8": "८", "9": "९" };
+  return String(str).replace(/[0-9]/g, d => map[d]);
+}
+
+function formatBsReadable(bsStr) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(bsStr || "").trim());
+  if (!m) return bsStr || "";
+  const y = Number(m[1]);
+  const mo = Number(m[2]);
+  const d = Number(m[3]);
+  const monthName = BS_MONTHS_NE[mo - 1] || mo;
+  return `वि.सं. ${toNepaliDigits(y)} ${monthName} ${toNepaliDigits(d)} (${bsStr})`;
+}
+
+function today() {
+  const d = new Date();
+  return d.getFullYear() + "-" +
+    String(d.getMonth() + 1).padStart(2, "0") + "-" +
+    String(d.getDate()).padStart(2, "0");
+}
+
+function todayBs() {
+  return adToBs(today());
+}
+
+function monthOf(date) {
+  return String(date || "").slice(0, 7);
+}
+
+function productById(id) {
+  return db.products.find(p => String(p.id) === String(id));
+}
+
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, ch => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  })[ch]);
+}
+
+function searchValue(id) {
+  return document.getElementById(id).value.trim().toLocaleLowerCase();
+}
+
+function showPage(pageId) {
+  closeNepaliCalendar();
+  document.querySelectorAll(".page").forEach(page => {
+    page.classList.remove("active");
+  });
+
+  document.querySelectorAll("nav button").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.page === pageId);
+  });
+
+  document.getElementById(pageId).classList.add("active");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  renderAll();
+}
+
+/* ================= POPUP NEPALI DATE PICKER ================= */
+const popupEl = document.getElementById("npCalendarPopup");
+const popupTitleEl = document.getElementById("npCalTitle");
+const popupDaysEl = document.getElementById("npCalDays");
+const prevMonthBtn = document.getElementById("npPrevMonth");
+const nextMonthBtn = document.getElementById("npNextMonth");
+const todayCalBtn = document.getElementById("npTodayBtn");
+
+let activeDateInput = null;
+let viewBsYear = 2083;
+let viewBsMonth = 9;
+
+function parseBsParts(bsStr) {
+  const m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(String(bsStr || "").trim());
+  if (!m) return null;
+  return { y: Number(m[1]), m: Number(m[2]), d: Number(m[3]) };
+}
+
+function getWeekdayOfBs(y, m, d) {
+  const ad = bsToAd(`${y}-${pad2(m)}-${pad2(d)}`);
+  const ms = parseAdToUtcMs(ad);
+  if (ms === null) return 0;
+  return new Date(ms).getUTCDay(); // 0 = Sun
+}
+
+function renderNepaliCalendarPopup() {
+  const monthName = BS_MONTHS_NE[viewBsMonth - 1] || viewBsMonth;
+  popupTitleEl.textContent = `${monthName} ${toNepaliDigits(viewBsYear)} (${viewBsYear}-${pad2(viewBsMonth)})`;
+
+  const daysInMonth = getBsMonthDays(viewBsYear, viewBsMonth);
+  const startWeekday = getWeekdayOfBs(viewBsYear, viewBsMonth, 1);
+  const currentTodayBs = todayBs();
+  const selectedVal = activeDateInput ? activeDateInput.value.trim() : "";
+
+  let html = "";
+  for (let i = 0; i < startWeekday; i++) {
+    html += `<span></span>`;
+  }
+
+  for (let day = 1; day <= daysInMonth; day++) {
+    const isoBs = `${viewBsYear}-${pad2(viewBsMonth)}-${pad2(day)}`;
+    const isToday = isoBs === currentTodayBs;
+    const isSelected = isoBs === selectedVal;
+    const cls = ["np-day-btn", isToday ? "today" : "", isSelected ? "selected" : ""].filter(Boolean).join(" ");
+    html += `<button type="button" class="${cls}" data-bs="${isoBs}">${toNepaliDigits(day)}</button>`;
+  }
+
+  popupDaysEl.innerHTML = html;
+}
+
+function positionNepaliCalendar(inputEl) {
+  const rect = inputEl.getBoundingClientRect();
+  const popupWidth = Math.min(316, window.innerWidth - 20);
+  let left = rect.left;
+  if (left + popupWidth > window.innerWidth - 10) {
+    left = Math.max(10, window.innerWidth - popupWidth - 10);
+  }
+
+  let top = rect.bottom + 6;
+  if (top + 310 > window.innerHeight) {
+    top = Math.max(10, rect.top - 310);
+  }
+
+  popupEl.style.left = `${left}px`;
+  popupEl.style.top = `${top}px`;
+}
+
+function openNepaliCalendar(inputEl) {
+  activeDateInput = inputEl;
+  const parsed = parseBsParts(inputEl.value) || parseBsParts(todayBs()) || { y: 2083, m: 9, d: 2 };
+  viewBsYear = parsed.y;
+  viewBsMonth = parsed.m;
+  renderNepaliCalendarPopup();
+  positionNepaliCalendar(inputEl);
+  popupEl.classList.add("open");
+  popupEl.setAttribute("aria-hidden", "false");
+}
+
+function closeNepaliCalendar() {
+  popupEl.classList.remove("open");
+  popupEl.setAttribute("aria-hidden", "true");
+  activeDateInput = null;
+}
+
+prevMonthBtn.addEventListener("click", () => {
+  viewBsMonth--;
+  if (viewBsMonth < 1) {
+    viewBsMonth = 12;
+    viewBsYear--;
+  }
+  renderNepaliCalendarPopup();
+});
+
+nextMonthBtn.addEventListener("click", () => {
+  viewBsMonth++;
+  if (viewBsMonth > 12) {
+    viewBsMonth = 1;
+    viewBsYear++;
+  }
+  renderNepaliCalendarPopup();
+});
+
+todayCalBtn.addEventListener("click", () => {
+  const tBs = todayBs();
+  if (activeDateInput) {
+    activeDateInput.value = tBs;
+    activeDateInput.dispatchEvent(new Event("change", { bubbles: true }));
+  }
+  closeNepaliCalendar();
+});
+
+popupDaysEl.addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-bs]");
+  if (!btn || !activeDateInput) return;
+  activeDateInput.value = btn.dataset.bs;
+  activeDateInput.dispatchEvent(new Event("change", { bubbles: true }));
+  closeNepaliCalendar();
+});
+
+document.addEventListener("click", (e) => {
+  if (!popupEl.classList.contains("open")) return;
+  if (!e.target.closest("#npCalendarPopup") && !e.target.closest(".np-date-input")) {
+    closeNepaliCalendar();
+  }
+});
+
+document.querySelectorAll(".np-date-input").forEach(input => {
+  input.addEventListener("focus", () => openNepaliCalendar(input));
+  input.addEventListener("click", () => openNepaliCalendar(input));
+});
+
+/* ================= RESET / CLEAR TEST DATA ================= */
+
+function resetDayReport(bsDateStr) {
+  if (!bsDateStr) return;
+  const adDateStr = bsToAd(bsDateStr) || bsDateStr;
+  if (!confirm(bsDateStr + " (वि.सं.) मितिको सबै बिक्री र खरिद हिसाब हटाउने हो?")) return;
+
+  db.sales = db.sales.filter(s => s.date !== adDateStr);
+  db.purchases = db.purchases.filter(p => p.date !== adDateStr);
+
+  saveDB();
+  renderAll();
+  alert(bsDateStr + " मितिको हिसाब रिसेट भयो।");
+}
+
+function resetMonthReport(bsMonthStr) {
+  if (!bsMonthStr) return;
+  if (!confirm(bsMonthStr + " (वि.सं.) महिनाको सबै बिक्री, नाफा र खरिद हिसाब हटाउने हो?")) return;
+
+  db.sales = db.sales.filter(s => monthOf(adToBs(s.date)) !== bsMonthStr);
+  db.purchases = db.purchases.filter(p => monthOf(adToBs(p.date)) !== bsMonthStr);
+
+  saveDB();
+  renderAll();
+  alert(bsMonthStr + " महिनाको बिक्री र हिसाब रिसेट भयो।");
+}
+
+function resetAllTestData() {
+  if (!confirm("सावधान! सबै सामान, मौज्दात, खरिद, बिक्री र हिसाब डेटा पूर्ण रूपमा हट्नेछ। के तपाईँ पक्का हुनुहुन्छ?")) {
+    return;
+  }
+
+  db = {
+    products: [],
+    purchases: [],
+    sales: []
+  };
+  previousLowIds = [];
+
+  saveDB();
+  renderAll();
+  alert("सबै टेस्ट डेटा हटाइएको छ। अब नयाँ डेटा राख्न सक्नुहुन्छ।");
+}
+
+/* ================= AUDIO ALERT ================= */
+
+let audioContext = null;
+let soundOn = localStorage.getItem(SOUND_KEY) !== "off";
+let previousLowIds = null;
+
+function updateSoundButton() {
+  const btn = document.getElementById("soundBtn");
+  btn.textContent = soundOn ? "🔔 आवाज: खुला" : "🔕 आवाज: बन्द";
+  btn.classList.toggle("off", !soundOn);
+}
+
+function getAudioContext() {
+  const AudioCtx = window.AudioContext || window.webkitAudioContext;
+  if (!AudioCtx) return null;
+
+  audioContext = audioContext || new AudioCtx();
+
+  if (audioContext.state === "suspended") {
+    audioContext.resume();
+  }
+
+  return audioContext;
+}
+
+function unlockAudio() {
+  try {
+    getAudioContext();
+  } catch (error) {}
+}
+
+document.addEventListener("pointerdown", unlockAudio, { once: true });
+document.addEventListener("keydown", unlockAudio, { once: true });
+
+function tone(ctx, startAt, frequency, duration) {
+  const oscillator = ctx.createOscillator();
+  const gain = ctx.createGain();
+
+  oscillator.type = "square";
+  oscillator.frequency.value = frequency;
+
+  gain.gain.setValueAtTime(0.0001, startAt);
+  gain.gain.exponentialRampToValueAtTime(0.18, startAt + 0.02);
+  gain.gain.exponentialRampToValueAtTime(0.0001, startAt + duration);
+
+  oscillator.connect(gain);
+  gain.connect(ctx.destination);
+
+  oscillator.start(startAt);
+  oscillator.stop(startAt + duration + 0.02);
+}
+
+function playBeep() {
+  if (!soundOn) return;
+
+  try {
+    const ctx = getAudioContext();
+    if (!ctx) return;
+
+    const t = ctx.currentTime;
+
+    tone(ctx, t, 880, 0.22);
+    tone(ctx, t + 0.32, 880, 0.22);
+    tone(ctx, t + 0.64, 1100, 0.35);
+  } catch (error) {
+    console.log("यो ब्राउजरमा आवाज उपलब्ध भएन।");
+  }
+}
+
+function pickVoice() {
+  const voices = window.speechSynthesis ? speechSynthesis.getVoices() : [];
+
+  return voices.find(v => v.lang.toLowerCase().startsWith("ne")) ||
+         voices.find(v => v.lang.toLowerCase().startsWith("hi")) ||
+         null;
+}
+
+if (window.speechSynthesis) {
+  speechSynthesis.onvoiceschanged = pickVoice;
+}
+
+function speak(text) {
+  if (!soundOn || !window.speechSynthesis) return;
+
+  try {
+    speechSynthesis.cancel();
+
+    const utter = new SpeechSynthesisUtterance(text);
+    const voice = pickVoice();
+
+    utter.voice = voice;
+    utter.lang = voice ? voice.lang : "ne-NP";
+    utter.rate = 0.9;
+    utter.volume = 1;
+
+    speechSynthesis.speak(utter);
+  } catch (error) {
+    console.log("बोल्ने सुविधा उपलब्ध भएन।");
+  }
+}
+
+function playLowStockAlert(names) {
+  if (!soundOn) return;
+
+  playBeep();
+
+  const list = names.slice(0, 3).join(", ");
+  const more = names.length > 3 ? " र अरू सामान" : "";
+
+  setTimeout(() => {
+    speak("दिप्सु भाइ, " + list + more + " को सामान कम भयो। कृपया मगाउनुहोस्।");
+  }, 1100);
+}
+
+document.getElementById("soundBtn").addEventListener("click", function() {
+  soundOn = !soundOn;
+  localStorage.setItem(SOUND_KEY, soundOn ? "on" : "off");
+  updateSoundButton();
+
+  if (soundOn) playLowStockAlert(["परीक्षण"]);
+});
+
+updateSoundButton();
+
+/* ================= LOW STOCK ================= */
+
+function checkLowStock() {
+  const low = db.products.filter(
+    p => Number(p.stock) <= Number(p.minStock)
+  );
+
+  const currentIds = low.map(p => String(p.id));
+
+  document.getElementById("lowNotice").innerHTML = low.length
+    ? '<div class="notice">⚠️ ' + low.length +
+      ' वटा सामानको मौज्दात कम छ। कृपया जाँच गर्नुहोस्।</div>'
+    : "";
+
+  document.getElementById("lowStockList").innerHTML = low.length
+    ? '<div class="low-grid">' + low.map(p =>
+        '<div class="low-item"><strong>' + escapeHTML(p.name) + '</strong>' +
+        '<span>' + p.stock + " " + escapeHTML(p.unit) +
+        " बाँकी • न्यूनतम सीमा " + p.minStock + "</span></div>"
+      ).join("") + "</div>"
+    : '<p class="good" style="margin-top:10px;">✅ अहिले कुनै सामानको मौज्दात न्यूनतम सीमाभन्दा तल छैन।</p>';
+
+  if (previousLowIds !== null) {
+    const newlyLow = low.filter(p => !previousLowIds.includes(String(p.id)));
+    if (newlyLow.length) playLowStockAlert(newlyLow.map(p => p.name));
+  }
+
+  previousLowIds = currentIds;
+}
+
+/* ================= FORMS ================= */
+
+document.getElementById("productForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("pName").value.trim();
+  const category = document.getElementById("pCategory").value.trim();
+  const unit = document.getElementById("pUnit").value.trim();
+  const minStock = Number(document.getElementById("pMin").value);
+
+  if (!name || !unit || !Number.isFinite(minStock) || minStock < 0) {
+    alert("सामानको नाम, एकाइ र न्यूनतम सीमा सही भर्नुहोस्।");
+    return;
+  }
+
+  if (db.products.some(
+    p => p.name.toLocaleLowerCase() === name.toLocaleLowerCase()
+  )) {
+    alert("यो सामान पहिल्यै थपिएको छ। मात्रा बढाउन 'सामान खरिद' पृष्ठ प्रयोग गर्नुहोस्।");
+    return;
+  }
+
+  const id = (window.crypto && crypto.randomUUID)
+    ? crypto.randomUUID()
+    : String(Date.now()) + Math.random();
+
+  db.products.push({
+    id,
+    name,
+    category,
+    unit,
+    minStock,
+    stock: 0,
+    cost: 0,
+    price: 0
+  });
+
+  saveDB();
+  this.reset();
+  document.getElementById("pMin").value = 5;
+
+  renderAll();
+  alert("सामान सुरक्षित भयो। अब खरिद पृष्ठबाट मात्रा थप्नुहोस्।");
+});
+
+document.getElementById("purchaseForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const p = productById(document.getElementById("buyProduct").value);
+  const qty = Number(document.getElementById("buyQty").value);
+  const cost = Number(document.getElementById("buyCost").value);
+  const price = Number(document.getElementById("buyPrice").value);
+  const rawBuyDate = document.getElementById("buyDate").value.trim();
+  const date = bsToAd(rawBuyDate);
+
+  if (
+    !p || !date ||
+    !Number.isFinite(qty) || qty <= 0 ||
+    !Number.isFinite(cost) || cost < 0 ||
+    !Number.isFinite(price) || price < 0
+  ) {
+    alert("खरिदको सबै विवरण र नेपाली मिति (YYYY-MM-DD) सही भर्नुहोस्।");
+    return;
+  }
+
+  db.purchases.push({
+    id: Date.now() + Math.random(),
+    productId: p.id,
+    name: p.name,
+    qty,
+    cost,
+    price,
+    total: qty * cost,
+    date
+  });
+
+  p.stock = Number(p.stock) + qty;
+  p.cost = cost;
+  p.price = price;
+
+  saveDB();
+  this.reset();
+  document.getElementById("buyProduct").value = "";
+  document.getElementById("buyDate").value = todayBs();
+
+  renderAll();
+  alert("खरिद विवरण सुरक्षित भयो। मौज्दात बढाइएको छ।");
+});
+
+document.getElementById("salesForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const p = productById(document.getElementById("saleProduct").value);
+  const qty = Number(document.getElementById("saleQty").value);
+  const price = Number(document.getElementById("salePrice").value);
+  const rawSaleDate = document.getElementById("saleDate").value.trim();
+  const date = bsToAd(rawSaleDate);
+
+  if (
+    !p || !date ||
+    !Number.isFinite(qty) || qty <= 0 ||
+    !Number.isFinite(price) || price < 0
+  ) {
+    alert("बिक्रीको विवरण र नेपाली मिति (YYYY-MM-DD) सही भर्नुहोस्।");
+    return;
+  }
+
+  if (qty > Number(p.stock)) {
+    alert("मौज्दात पर्याप्त छैन। बाँकी मौज्दात: " + p.stock + " " + p.unit);
+    return;
+  }
+
+  const costAtSale = Number(p.cost || 0);
+
+  const sale = {
+    id: Date.now() + Math.random(),
+    productId: p.id,
+    name: p.name,
+    qty,
+    cost: costAtSale,
+    price,
+    total: qty * price,
+    profit: qty * (price - costAtSale),
+    date
+  };
+
+  db.sales.push(sale);
+  p.stock = Number(p.stock) - qty;
+
+  saveDB();
+  this.reset();
+  document.getElementById("saleProduct").value = "";
+  document.getElementById("saleDate").value = todayBs();
+
+  renderAll();
+
+  alert(
+    "बिक्री सुरक्षित भयो।\n" +
+    "जम्मा बिक्री: " + money(sale.total) + "\n" +
+    "कुल नाफा: " + money(sale.profit)
+  );
+});
+
+/* ================= RENDER ================= */
+
+function sumSales(sales) {
+  return sales.reduce((sum, s) => sum + Number(s.total || 0), 0);
+}
+
+function sumProfit(sales) {
+  return sales.reduce((sum, s) => sum + Number(s.profit || 0), 0);
+}
+
+function renderDashboard() {
+  const tBs = todayBs();
+  const mBs = monthOf(tBs);
+
+  document.getElementById("headerBsDate").textContent = "📅 " + formatBsReadable(tBs);
+
+  const todays = db.sales.filter(s => adToBs(s.date) === tBs);
+  const monthly = db.sales.filter(s => monthOf(adToBs(s.date)) === mBs);
+
+  document.getElementById("todaySales").textContent =
+    money(sumSales(todays));
+
+  document.getElementById("todayProfit").textContent =
+    money(sumProfit(todays));
+
+  document.getElementById("monthProfit").textContent =
+    money(sumProfit(monthly));
+
+  document.getElementById("monthSales").textContent =
+    money(sumSales(monthly));
+
+  const totals = {};
+
+  db.products.forEach(p => {
+    totals[p.unit] = (totals[p.unit] || 0) + Number(p.stock || 0);
+  });
+
+  document.getElementById("stockCount").textContent =
+    Object.entries(totals)
+      .map(([unit, total]) => total.toLocaleString("ne-NP") + " " + unit)
+      .join(" • ") || "०";
+
+  document.getElementById("stockValue").textContent =
+    money(db.products.reduce(
+      (sum, p) => sum + Number(p.stock || 0) * Number(p.cost || 0), 0
+    ));
+
+  checkLowStock();
+}
+
+function renderProducts() {
+  const q = searchValue("productSearch");
+
+  const shown = db.products.filter(p =>
+    (p.name + " " + (p.category || "")).toLocaleLowerCase().includes(q)
+  );
+
+  document.getElementById("productTable").innerHTML =
+    shown.map(p => `
+      <tr>
+        <td><strong>${escapeHTML(p.name)}</strong></td>
+        <td>${escapeHTML(p.category || "—")}</td>
+        <td><span class="badge ${Number(p.stock) <= Number(p.minStock) ? "bad" : "ok"}">${p.stock}</span></td>
+        <td>${escapeHTML(p.unit)}</td>
+        <td>${money(p.cost)}</td>
+        <td>${money(p.price)}</td>
+        <td>${p.minStock}</td>
+        <td>
+          <button type="button" onclick="editProduct('${escapeHTML(p.id)}')">
+            ✏️ Edit
+          </button>
+          <button type="button" onclick="deleteProduct('${escapeHTML(p.id)}')">
+            🗑️ Delete
+          </button>
+        </td>
+      </tr>
+    `).join("") ||
+    `<tr><td colspan="8">${db.products.length ? "केही फेला परेन।" : "पहिले सामान थप्नुहोस्।"}</td></tr>`;
+}
+
+function renderPurchases() {
+  const q = searchValue("purchaseSearch");
+
+  const shown = [...db.purchases].reverse().filter(x => {
+    const bs = adToBs(x.date);
+    return (x.name + " " + bs + " " + x.date).toLocaleLowerCase().includes(q);
+  });
+
+  document.getElementById("purchaseTable").innerHTML =
+    shown.map(x => {
+      const bs = adToBs(x.date);
+      return `
+        <tr>
+          <td>${escapeHTML(bs)} <small class="muted">(${escapeHTML(x.date)})</small></td>
+          <td><strong>${escapeHTML(x.name)}</strong></td>
+          <td>${x.qty}</td>
+          <td>${money(x.cost)}</td>
+          <td>${money(x.total)}</td>
+        </tr>
+      `;
+    }).join("") ||
+    `<tr><td colspan="5">${db.purchases.length ? "केही फेला परेन।" : "खरिद विवरण छैन।"}</td></tr>`;
+}
+
+function renderSales() {
+  const q = searchValue("salesSearch");
+
+  const shown = [...db.sales].reverse().filter(x => {
+    const bs = adToBs(x.date);
+    return (x.name + " " + bs + " " + x.date).toLocaleLowerCase().includes(q);
+  });
+
+  document.getElementById("salesTable").innerHTML =
+    shown.map(x => {
+      const bs = adToBs(x.date);
+      return `
+        <tr>
+          <td>${escapeHTML(bs)} <small class="muted">(${escapeHTML(x.date)})</small></td>
+          <td><strong>${escapeHTML(x.name)}</strong></td>
+          <td>${x.qty}</td>
+          <td>${money(x.price)}</td>
+          <td>${money(x.total)}</td>
+          <td class="${x.profit < 0 ? "low" : "good"}">${money(x.profit)}</td>
+        </tr>
+      `;
+    }).join("") ||
+    `<tr><td colspan="6">${db.sales.length ? "केही फेला परेन।" : "बिक्री विवरण छैन।"}</td></tr>`;
+
+  const p = productById(document.getElementById("saleProduct").value);
+
+  document.getElementById("saleHint").textContent = p
+    ? "बाँकी मौज्दात: " + p.stock + " " + p.unit +
+      " | खरिद मूल्य: " + money(p.cost) +
+      " | सुझाइएको बिक्री मूल्य: " + money(p.price)
+    : "सामान छानेपछि मौज्दात र सुझाइएको बिक्री मूल्य यहाँ देखिन्छ।";
+}
+
+function renderReport() {
+  const rawSelected = document.getElementById("reportDate").value.trim() || todayBs();
+  const selectedBs = parseBsParts(rawSelected) ? rawSelected : todayBs();
+  const monthBs = monthOf(selectedBs);
+
+  const daily = db.sales.filter(s => adToBs(s.date) === selectedBs);
+  const monthly = db.sales.filter(s => monthOf(adToBs(s.date)) === monthBs);
+
+  const purchasesToday = db.purchases.filter(p => adToBs(p.date) === selectedBs);
+  const purchasesMonth = db.purchases.filter(p => monthOf(adToBs(p.date)) === monthBs);
+
+  const monthParts = monthBs.split("-");
+  const monthLabel = monthParts.length === 2
+    ? `${BS_MONTHS_NE[Number(monthParts[1]) - 1] || monthParts[1]} ${toNepaliDigits(monthParts[0])} (${monthBs})`
+    : monthBs;
+
+  document.getElementById("reportResult").innerHTML = `
+    <div class="report-grid">
+      <div class="report-box">
+        <h3>📅 दैनिक विवरण: ${escapeHTML(formatBsReadable(selectedBs))}</h3>
+        <p><span>जम्मा बिक्री</span> <strong>${money(sumSales(daily))}</strong></p>
+        <p><span>बेचेको सामानबाट कुल नाफा</span> <strong>${money(sumProfit(daily))}</strong></p>
+        <p><span>आजको खरिद खर्च</span> <strong>${money(purchasesToday.reduce((a, x) => a + Number(x.total || 0), 0))}</strong></p>
+        <div class="report-actions">
+          <button type="button" class="danger-btn" onclick="resetDayReport('${escapeHTML(selectedBs)}')">
+            🔄 यो दिनको हिसाब रिसेट गर्नुहोस्
+          </button>
+        </div>
+      </div>
+
+      <div class="report-box">
+        <h3>🗓️ मासिक विवरण: ${escapeHTML(monthLabel)}</h3>
+        <p><span>जम्मा बिक्री</span> <strong>${money(sumSales(monthly))}</strong></p>
+        <p><span>बेचेको सामानबाट कुल नाफा</span> <strong>${money(sumProfit(monthly))}</strong></p>
+        <p><span>महिनाको खरिद खर्च</span> <strong>${money(purchasesMonth.reduce((a, x) => a + Number(x.total || 0), 0))}</strong></p>
+        <div class="report-actions">
+          <button type="button" class="danger-btn" onclick="resetMonthReport('${escapeHTML(monthBs)}')">
+            🔄 यो महिनाको बिक्री र हिसाब रिसेट गर्नुहोस्
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <p class="small muted" style="margin-top:14px;">
+      कुल नाफा = बिक्री रकम − बेचेको सामानको खरिद लागत।
+      पसल भाडा, बिजुली र तलबजस्ता खर्च घटाइएको छैन।
+    </p>
+  `;
+}
+
+function renderAll() {
+  renderProducts();
+  renderPurchases();
+  renderSales();
+  renderDashboard();
+  renderReport();
+}
+
+/* ================= सामान खोज्ने सूची (suggestion) ================= */
+
+function matchProducts(q) {
+  const starts = db.products.filter(p =>
+    p.name.toLocaleLowerCase().startsWith(q)
+  );
+
+  const contains = db.products.filter(p =>
+    !starts.includes(p) && p.name.toLocaleLowerCase().includes(q)
+  );
+
+  return [...starts, ...contains];
+}
+
+function connectProductPicker(prefix) {
+  const search = document.getElementById(prefix + "ProductSearch");
+  const hidden = document.getElementById(prefix + "Product");
+  const list = document.getElementById(prefix + "ProductList");
+
+  function showList() {
+    const q = search.value.trim().toLocaleLowerCase();
+    const found = matchProducts(q);
+
+    list.innerHTML = found.length
+      ? found.map(p =>
+          `<div data-id="${escapeHTML(p.id)}">${escapeHTML(p.name)} <small>(मौज्दात: ${p.stock} ${escapeHTML(p.unit)})</small></div>`
+        ).join("")
+      : '<div class="none">केही फेला परेन</div>';
+
+    list.classList.add("open");
+  }
+
+  function choose(p) {
+    search.value = p.name;
+    hidden.value = p.id;
+    list.classList.remove("open");
+
+    if (prefix === "sale") renderSales();
+  }
+
+  search.addEventListener("input", () => {
+    const name = search.value.trim().toLocaleLowerCase();
+    const exact = db.products.find(x => x.name.toLocaleLowerCase() === name);
+
+    hidden.value = exact ? exact.id : "";
+
+    showList();
+
+    if (prefix === "sale") renderSales();
+  });
+
+  search.addEventListener("focus", showList);
+  search.addEventListener("click", showList);
+
+  search.addEventListener("keydown", event => {
+    if (event.key === "Enter" && list.classList.contains("open")) {
+      const first = list.querySelector("[data-id]");
+
+      if (first) {
+        event.preventDefault();
+        choose(productById(first.dataset.id));
+      }
+    }
+
+    if (event.key === "Escape") {
+      list.classList.remove("open");
+    }
+  });
+
+  list.addEventListener("mousedown", event => {
+    const item = event.target.closest("[data-id]");
+    if (!item) return;
+
+    event.preventDefault();
+    choose(productById(item.dataset.id));
+  });
+
+  document.addEventListener("click", event => {
+    if (!event.target.closest("#" + prefix + "Picker")) {
+      list.classList.remove("open");
+    }
+  });
+}
+
+/* ================= EVENTS ================= */
+
+connectProductPicker("buy");
+connectProductPicker("sale");
+
+document.getElementById("reportDate").addEventListener("change", renderReport);
+
+document.getElementById("productSearch").addEventListener("input", renderProducts);
+document.getElementById("purchaseSearch").addEventListener("input", renderPurchases);
+document.getElementById("salesSearch").addEventListener("input", renderSales);
+
+const initialBs = todayBs();
+document.getElementById("buyDate").value = initialBs;
+document.getElementById("saleDate").value = initialBs;
+document.getElementById("reportDate").value = initialBs;
+
+renderAll();
+
+/* ================= EDIT / DELETE ================= */
+
+function editProduct(id) {
+  const p = productById(id);
+  if (!p) return;
+
+  const fields = [
+    ["name", "सामानको नाम"],
+    ["category", "सामानको प्रकार"],
+    ["unit", "एकाइ"],
+    ["stock", "मौज्दात", true],
+    ["cost", "खरिद मूल्य (रु.)", true],
+    ["price", "बिक्री मूल्य (रु.)", true],
+    ["minStock", "न्यूनतम सीमा", true]
+  ];
+  const next = {};
+
+  for (const [key, label, isNumber] of fields) {
+    const input = prompt(label + ":", p[key] ?? "");
+    if (input === null) return;
+
+    const value = input.trim();
+    if (
+      (key !== "category" && value === "") ||
+      (isNumber && !(Number.isFinite(Number(value)) && Number(value) >= 0))
+    ) {
+      alert(label + " सही भर्नुहोस्। (अंक 0-9 मा लेख्नुहोस्)");
+      return;
+    }
+    next[key] = isNumber ? Number(value) : value;
+  }
+
+  if (db.products.some(x => x !== p &&
+      x.name.toLocaleLowerCase() === next.name.toLocaleLowerCase())) {
+    alert("यो नामको सामान पहिल्यै छ।");
+    return;
+  }
+
+  Object.assign(p, next);
+
+  [...db.purchases, ...db.sales]
+    .filter(x => String(x.productId) === String(id))
+    .forEach(x => { x.name = p.name; });
+
+  saveDB();
+  renderAll();
+}
+
+function deleteProduct(id) {
+  const p = productById(id);
+  if (!p) return;
+
+  if (!confirm("'" + p.name + "' हटाउने हो? खरिद र बिक्री इतिहास भने रहनेछ।")) return;
+
+  db.products = db.products.filter(x => x !== p);
+  saveDB();
+  renderAll();
+}
+</script>
+
+</body>
+</html>
